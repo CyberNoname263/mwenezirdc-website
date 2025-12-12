@@ -1,0 +1,11 @@
+{
+  "name": "create-anything",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm --workspace web run dev",
+    "install-all": "npm install --workspaces"
+  }
+}

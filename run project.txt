@@ -1,0 +1,3 @@
+cd "C:\Users\ptape\Music\MRDC FINANCE-IT Projects\Website_Fixed_with_root_package\Website_Fixed_with_root_package\create-anything\apps\web"
+npm install
+npm run dev
